@@ -1,0 +1,82 @@
+==========================================================================
+  OYUNCU 17  -  RAM TESTİ
+==========================================================================
+Tarih        : saat ayarlı değil (kartta RTC yok)
+Cihaz        : ky x1 orangepi-rv2 board
+İşlemci      : riscv64, 4 çekirdek, SIMD: yok (skaler), governor: performance
+Frekans      : 1600 MHz'e sabit
+Bellek       : 3810 MB   Çekirdek (kernel): 6.6.63-ky
+Ekran        : rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz  [DRM/KMS (dumb buffer + page flip)]
+Kol / Ses    : Logitech Logitech Dual Action / plughw:1,0
+İş yükü      : sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+Yük kimliği  : a70f770f  (iki kartta aynı değilse sonuçlar karşılaştırılamaz)
+
+BİR BAKIŞTA
+--------------------------------------------------------------------------
+  Ortalama 52.9 FPS  |  en kötü %1: 29.9 FPS  |  zamanında kare: %86.9
+  Kare süresi 18.91 ± 5.63 ms  |  girdi gecikmesi 39.5 ms
+  CPU %22  |  RAM 446 MB  |  sıcaklık 49.0 °C
+
+AKICILIK
+                                       GENEL     Hafif      Orta      Ağır
+--------------------------------------------------------------------------
+Ortalama FPS                            52.9      59.8      58.1      40.7
+En kötü %1 kare FPS                     29.9      59.6      29.9      29.9
+En düşük anlık FPS                      29.8      59.6      29.9      29.8
+Zamanında gelen kare (%)                86.9     100.0      97.1      53.1
+Takılma sayısı                             0         0         0         0
+
+KARE ZAMANLAMASI
+                                       GENEL     Hafif      Orta      Ağır
+--------------------------------------------------------------------------
+Ortalama kare süresi (ms)              18.91     16.72     17.21     24.55
+Varyans (ms²)                          31.66      0.00      7.91     69.08
+Standart sapma (ms)                     5.63      0.02      2.81      8.31
+Ardışık kare farkı (jitter) (ms)        4.19      0.03      1.00     14.87
+Ortanca (ms)                           16.72     16.71     16.72     16.78
+%95'lik dilim (ms)                     33.40     16.75     16.76     33.43
+%99'luk dilim (ms)                     33.43     16.76     33.42     33.45
+En uzun kare (ms)                      33.50     16.78     33.48     33.50
+
+KARE BAŞINA HARCANAN İŞ SÜRESİ (ekran beklemesi hariç)
+                                       GENEL     Hafif      Orta      Ağır
+--------------------------------------------------------------------------
+Toplam iş (ms)                         16.40     10.72     16.54     24.55
+Toplam iş, %95'lik dilim (ms)          25.39     12.87     18.92     25.99
+  Test yükü (ms)                        8.57      3.23      8.41     16.64
+  Oyun sahnesi çizimi (ms)              6.42      6.10      6.73      6.45
+
+RAM TESTİ - DONANIM HIZI
+--------------------------------------------------------------------------
+Bellek kopyalama (MB/sn)                5192      5162      5191      5203
+Bellek triad (MB/sn)                    4412      4385      4413      4420
+Rastgele erişim (ns)                   267.7     291.7     267.5     262.0
+  Not: 3 x 64 MB dizi + 32 MB rastgele erişim tablosu, tek iş parçacığı
+
+GİRDİ GECİKMESİ (tuşa basma -> sonucun ekrana çıkması)
+                                       GENEL     Hafif      Orta      Ağır
+--------------------------------------------------------------------------
+Ölçülen girdi sayısı                     142        42        64        36
+Ortalama (ms)                           39.5      40.6      35.4      45.6
+%95'lik dilim (ms)                      53.6      48.4      47.0      63.7
+En yüksek (ms)                          65.7      48.5      49.4      65.7
+
+SİSTEM KULLANIMI
+                                       GENEL     Hafif      Orta      Ağır
+--------------------------------------------------------------------------
+CPU, tüm çekirdekler ortalaması (%)      22.3      16.7      24.7      25.6
+CPU, en yüksek (%)                      26.4      20.4      26.4      26.2
+Oyunun CPU'su, 1 çekirdek=100 (%)         89        67        98       102
+RAM, sistem (MB)                         446       446       446       446
+RAM, yalnız oyun (MB)                    269       269       269       269
+Sıcaklık, ortalama (°C)                 47.9      47.6      47.9      48.2
+Sıcaklık, en yüksek (°C)                49.0      49.0      49.0      49.0
+CPU frekansı, ortalama (MHz)            1600      1600      1600      1600
+CPU frekansı, en düşük (MHz)            1600      1600      1600      1600
+
+TEST BİLGİSİ
+--------------------------------------------------------------------------
+Ölçülen süre / kare sayısı  : 90.0 sn / 4758 kare (hedef kare süresi 16.72 ms)
+Skor / yenilen / ölüm       : 7490 / 24 / 1
+Duraklatma                  : 0  (HDMI kopması: 0, kol kopması: 0) - bu süreler ölçüme katılmaz
+Ses tamponu boşalması       : 0

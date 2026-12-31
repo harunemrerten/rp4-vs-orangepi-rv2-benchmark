@@ -1,0 +1,17 @@
+OYUNCU 7 ÖZETİ  -  ky x1 orangepi-rv2 board (riscv64)
+Tarih: saat ayarlı değil (kartta RTC yok)
+
+                                        CPU TESTİ      RAM TESTİ   GRAFİK TESTİ
+-------------------------------------------------------------------------------
+Ortalama FPS                                 50.9           52.9           31.6
+En kötü %1 kare FPS                          29.9           29.9           19.9
+Kare süresi (ms)                            19.64          18.89          31.61
+Kare süresi varyansı (ms²)                  40.27          31.36         122.84
+Zamanında gelen kare (%)                     82.5           87.0           28.0
+Kare başına iş süresi (ms)                  16.01          16.39          31.59
+Girdi gecikmesi (ms)                         44.3           42.4           59.5
+CPU kullanımı (%)                            57.2           23.6           26.7
+RAM kullanımı (MB)                            217            441            221
+En yüksek sıcaklık (°C)                      51.0           48.0           48.0
+Skor                                        10475          14615          17440
+Durum                                  tamamlandı     tamamlandı     tamamlandı

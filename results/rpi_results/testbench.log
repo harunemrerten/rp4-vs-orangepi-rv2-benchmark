@@ -1,0 +1,576 @@
+[    7.550] DRM karti: /dev/dri/card0 (vc4)
+[    7.607] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.386] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.386] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.386] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.401] Ses aygiti: plughw:2,0
+[    8.429] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.484] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.523] Kare zamani: surucunun vblank damgasi
+[   45.529] Oyuncu 1 basladi
+[   45.529] Oyuncu 1 cputest basliyor
+[   79.502]   2. dalga (32 C)
+[  109.508]   3. dalga (36 C)
+[  139.616] Oyuncu 1 cputest kaydedildi (tamamlandi)
+[  149.092] Oyuncu 1 ramtest basliyor
+[  183.629]   2. dalga (39 C)
+[  213.635]   3. dalga (40 C)
+[  243.737] Oyuncu 1 ramtest kaydedildi (tamamlandi)
+[  248.288] Oyuncu 1 graphictest basliyor
+[  282.273]   2. dalga (41 C)
+[  312.279]   3. dalga (43 C)
+[  342.397] Oyuncu 1 graphictest kaydedildi (tamamlandi)
+[  350.049] Oyuncu 1 oturumu bitti (3/3 bolum tamam)
+[  362.752] Menuden kapatildi
+[    7.736] DRM karti: /dev/dri/card0 (vc4)
+[    7.793] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.560] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.560] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.560] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.572] Ses aygiti: plughw:2,0
+[    8.608] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.664] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.693] Kare zamani: surucunun vblank damgasi
+[  158.707] Oyuncu 2 basladi
+[  158.707] Oyuncu 2 cputest basliyor
+[  192.675]   2. dalga (44 C)
+[  222.681]   3. dalga (45 C)
+[  252.782] Oyuncu 2 cputest kaydedildi (tamamlandi)
+[  252.954] Oyuncu 2 ramtest basliyor
+[  287.507]   2. dalga (46 C)
+[  317.513]   3. dalga (47 C)
+[  347.620] Oyuncu 2 ramtest kaydedildi (tamamlandi)
+[  349.909] Oyuncu 2 graphictest basliyor
+[  383.894]   2. dalga (48 C)
+[  413.900]   3. dalga (48 C)
+[  444.001] Oyuncu 2 graphictest kaydedildi (tamamlandi)
+[  446.907] Oyuncu 2 oturumu bitti (3/3 bolum tamam)
+[  448.409] Menuden kapatildi
+[    7.667] DRM karti: /dev/dri/card0 (vc4)
+[    7.724] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.481] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.481] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.481] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.496] Ses aygiti: plughw:2,0
+[    8.520] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.576] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.604] Kare zamani: surucunun vblank damgasi
+[   25.200] Oyuncu 3 basladi
+[   25.200] Oyuncu 3 cputest basliyor
+[   59.172]   2. dalga (34 C)
+[   89.178]   3. dalga (37 C)
+[  119.280] Oyuncu 3 cputest kaydedildi (tamamlandi)
+[  121.708] Oyuncu 3 ramtest basliyor
+[  156.245]   2. dalga (39 C)
+[  186.250]   3. dalga (39 C)
+[  216.349] Oyuncu 3 ramtest kaydedildi (tamamlandi)
+[  217.293] Oyuncu 3 graphictest basliyor
+[  251.277]   2. dalga (41 C)
+[  281.283]   3. dalga (43 C)
+[  311.383] Oyuncu 3 graphictest kaydedildi (tamamlandi)
+[  313.103] Oyuncu 3 oturumu bitti (3/3 bolum tamam)
+[  318.031] Menuden kapatildi
+[    7.676] DRM karti: /dev/dri/card0 (vc4)
+[    7.732] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.489] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.489] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.489] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.503] Ses aygiti: plughw:2,0
+[    8.528] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.584] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.617] Kare zamani: surucunun vblank damgasi
+[  145.002] Oyuncu 4 basladi
+[  145.002] Oyuncu 4 cputest basliyor
+[  178.975]   2. dalga (43 C)
+[  208.981]   3. dalga (45 C)
+[  239.081] Oyuncu 4 cputest kaydedildi (tamamlandi)
+[  243.868] Oyuncu 4 ramtest basliyor
+[  278.404]   2. dalga (45 C)
+[  308.410]   3. dalga (47 C)
+[  338.512] Oyuncu 4 ramtest kaydedildi (tamamlandi)
+[  342.963] Oyuncu 4 graphictest basliyor
+[  376.948]   2. dalga (47 C)
+[  406.954]   3. dalga (48 C)
+[  437.055] Oyuncu 4 graphictest kaydedildi (tamamlandi)
+[  437.403] Oyuncu 4 oturumu bitti (3/3 bolum tamam)
+[  444.856] Menuden kapatildi
+[    7.679] DRM karti: /dev/dri/card0 (vc4)
+[    7.736] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.494] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.494] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.494] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.507] Ses aygiti: plughw:2,0
+[    8.540] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.596] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.638] Kare zamani: surucunun vblank damgasi
+[   14.601] Oyuncu 5 basladi
+[   14.601] Oyuncu 5 cputest basliyor
+[   48.575]   2. dalga (30 C)
+[   78.581]   3. dalga (34 C)
+[  108.680] Oyuncu 5 cputest kaydedildi (tamamlandi)
+[  111.144] Oyuncu 5 ramtest basliyor
+[  145.680]   2. dalga (38 C)
+[  175.686]   3. dalga (39 C)
+[  205.784] Oyuncu 5 ramtest kaydedildi (tamamlandi)
+[  208.350] Oyuncu 5 graphictest basliyor
+[  242.335]   2. dalga (42 C)
+[  272.341]   3. dalga (43 C)
+[  302.440] Oyuncu 5 graphictest kaydedildi (tamamlandi)
+[  307.437] Oyuncu 5 oturumu bitti (3/3 bolum tamam)
+[  310.979] Menuden kapatildi
+[    7.531] DRM karti: /dev/dri/card0 (vc4)
+[    7.588] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.345] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.345] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.345] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.357] Ses aygiti: plughw:2,0
+[    8.392] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.448] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.489] Kare zamani: surucunun vblank damgasi
+[  147.616] Oyuncu 6 basladi
+[  147.616] Oyuncu 6 cputest basliyor
+[  181.589]   2. dalga (40 C)
+[  211.595]   3. dalga (41 C)
+[  241.696] Oyuncu 6 cputest kaydedildi (tamamlandi)
+[  247.485] Oyuncu 6 ramtest basliyor
+[  282.021]   2. dalga (42 C)
+[  312.027]   3. dalga (43 C)
+[  342.126] Oyuncu 6 ramtest kaydedildi (tamamlandi)
+[  344.708] Oyuncu 6 graphictest basliyor
+[  378.693]   2. dalga (43 C)
+[  408.698]   3. dalga (44 C)
+[  438.819] Oyuncu 6 graphictest kaydedildi (tamamlandi)
+[  451.183] Oyuncu 6 oturumu bitti (3/3 bolum tamam)
+[  452.652] Menuden kapatildi
+[    7.691] DRM karti: /dev/dri/card0 (vc4)
+[    7.747] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.504] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.504] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.504] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.516] Ses aygiti: plughw:2,0
+[    8.552] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.608] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.648] Kare zamani: surucunun vblank damgasi
+[   23.805] Oyuncu 7 basladi
+[   23.805] Oyuncu 7 cputest basliyor
+[   57.779]   2. dalga (31 C)
+[   87.785]   3. dalga (34 C)
+[  117.885] Oyuncu 7 cputest kaydedildi (tamamlandi)
+[  120.449] Oyuncu 7 ramtest basliyor
+[  154.985]   2. dalga (37 C)
+[  184.991]   3. dalga (38 C)
+[  215.090] Oyuncu 7 ramtest kaydedildi (tamamlandi)
+[  217.287] Oyuncu 7 graphictest basliyor
+[  251.272]   2. dalga (41 C)
+[  281.278]   3. dalga (42 C)
+[  311.375] Oyuncu 7 graphictest kaydedildi (tamamlandi)
+[  311.577] Oyuncu 7 oturumu bitti (3/3 bolum tamam)
+[  318.211] Menuden kapatildi
+[    7.691] DRM karti: /dev/dri/card0 (vc4)
+[    7.747] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.507] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.507] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.507] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.519] Ses aygiti: plughw:2,0
+[    8.549] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.604] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.633] Kare zamani: surucunun vblank damgasi
+[  131.980] Oyuncu 8 basladi
+[  131.981] Oyuncu 8 cputest basliyor
+[  165.953]   2. dalga (41 C)
+[  195.959]   3. dalga (44 C)
+[  226.061] Oyuncu 8 cputest kaydedildi (tamamlandi)
+[  229.592] Oyuncu 8 ramtest basliyor
+[  264.128]   2. dalga (44 C)
+[  294.134]   3. dalga (44 C)
+[  324.251] Oyuncu 8 ramtest kaydedildi (tamamlandi)
+[  326.514] Oyuncu 8 graphictest basliyor
+[  360.499]   2. dalga (45 C)
+[  390.505]   3. dalga (44 C)
+[  420.608] Oyuncu 8 graphictest kaydedildi (tamamlandi)
+[  429.061] Oyuncu 8 oturumu bitti (3/3 bolum tamam)
+[  430.947] Menuden kapatildi
+[    7.596] DRM karti: /dev/dri/card0 (vc4)
+[    7.653] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.409] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.409] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.409] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.425] Ses aygiti: plughw:2,0
+[    8.456] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.508] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.547] Kare zamani: surucunun vblank damgasi
+[   19.191] Oyuncu 9 basladi
+[   19.191] Oyuncu 9 cputest basliyor
+[   53.165]   2. dalga (30 C)
+[   83.171]   3. dalga (34 C)
+[  113.271] Oyuncu 9 cputest kaydedildi (tamamlandi)
+[  114.814] Oyuncu 9 ramtest basliyor
+[  149.351]   2. dalga (38 C)
+[  179.357]   3. dalga (39 C)
+[  209.457] Oyuncu 9 ramtest kaydedildi (tamamlandi)
+[  210.416] Oyuncu 9 graphictest basliyor
+[  244.400]   2. dalga (40 C)
+[  274.406]   3. dalga (41 C)
+[  304.507] Oyuncu 9 graphictest kaydedildi (tamamlandi)
+[  307.261] Oyuncu 9 oturumu bitti (3/3 bolum tamam)
+[  308.598] Menuden kapatildi
+[    7.602] DRM karti: /dev/dri/card0 (vc4)
+[    7.659] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.471] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.471] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.471] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.483] Ses aygiti: plughw:2,0
+[    8.520] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.576] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.613] Kare zamani: surucunun vblank damgasi
+[  161.647] Oyuncu 10 basladi
+[  161.647] Oyuncu 10 cputest basliyor
+[  195.621]   2. dalga (42 C)
+[  225.627]   3. dalga (44 C)
+[  255.730] Oyuncu 10 cputest kaydedildi (tamamlandi)
+[  266.147] Oyuncu 10 ramtest basliyor
+[  300.683]   2. dalga (44 C)
+[  330.689]   3. dalga (45 C)
+[  360.807] Oyuncu 10 ramtest kaydedildi (tamamlandi)
+[  364.272] Oyuncu 10 graphictest basliyor
+[  398.257]   2. dalga (46 C)
+[  428.263]   3. dalga (45 C)
+[  458.368] Oyuncu 10 graphictest kaydedildi (tamamlandi)
+[  462.273] Oyuncu 10 oturumu bitti (3/3 bolum tamam)
+[  464.578] Menuden kapatildi
+[    7.743] DRM karti: /dev/dri/card0 (vc4)
+[    7.800] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.560] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.560] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.560] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.575] Ses aygiti: plughw:2,0
+[    8.601] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.656] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.691] Kare zamani: surucunun vblank damgasi
+[   23.029] Oyuncu 11 basladi
+[   23.029] Oyuncu 11 cputest basliyor
+[   57.003]   2. dalga (31 C)
+[   87.009]   3. dalga (35 C)
+[  117.112] Oyuncu 11 cputest kaydedildi (tamamlandi)
+[  119.823] Oyuncu 11 ramtest basliyor
+[  154.359]   2. dalga (38 C)
+[  184.365]   3. dalga (39 C)
+[  214.466] Oyuncu 11 ramtest kaydedildi (tamamlandi)
+[  216.644] Oyuncu 11 graphictest basliyor
+[  250.629]   2. dalga (42 C)
+[  280.635]   3. dalga (42 C)
+[  310.737] Oyuncu 11 graphictest kaydedildi (tamamlandi)
+[  313.424] Oyuncu 11 oturumu bitti (3/3 bolum tamam)
+[  318.839] Menuden kapatildi
+[    7.792] DRM karti: /dev/dri/card0 (vc4)
+[    7.848] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.647] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.647] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.647] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.659] Ses aygiti: plughw:2,0
+[    8.693] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.748] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.776] Kare zamani: surucunun vblank damgasi
+[  275.402] Oyuncu 12 basladi
+[  275.402] Oyuncu 12 cputest basliyor
+[  309.372]   2. dalga (45 C)
+[  339.378]   3. dalga (47 C)
+[  410.873] Oyuncu 12 cputest kaydedildi (tamamlandi)
+[  425.484] Oyuncu 12 ramtest basliyor
+[  460.020]   2. dalga (47 C)
+[  490.026]   3. dalga (48 C)
+[  520.128] Oyuncu 12 ramtest kaydedildi (tamamlandi)
+[  523.743] Oyuncu 12 graphictest basliyor
+[  557.728]   2. dalga (48 C)
+[  587.734]   3. dalga (47 C)
+[  617.852] Oyuncu 12 graphictest kaydedildi (tamamlandi)
+[  623.348] Oyuncu 12 oturumu bitti (3/3 bolum tamam)
+[  624.533] Menuden kapatildi
+[    7.695] DRM karti: /dev/dri/card0 (vc4)
+[    7.752] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.510] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.510] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.510] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.525] Ses aygiti: plughw:2,0
+[    8.555] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.608] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.646] Kare zamani: surucunun vblank damgasi
+[   44.917] Oyuncu 13 basladi
+[   44.917] Oyuncu 13 cputest basliyor
+[   78.889]   2. dalga (31 C)
+[  108.895]   3. dalga (37 C)
+[  138.998] Oyuncu 13 cputest kaydedildi (tamamlandi)
+[  140.222] Oyuncu 13 ramtest basliyor
+[  174.758]   2. dalga (39 C)
+[  204.764]   3. dalga (40 C)
+[  234.864] Oyuncu 13 ramtest kaydedildi (tamamlandi)
+[  236.692] Oyuncu 13 graphictest basliyor
+[  270.677]   2. dalga (42 C)
+[  300.683]   3. dalga (43 C)
+[  330.783] Oyuncu 13 graphictest kaydedildi (tamamlandi)
+[  344.504] Oyuncu 13 oturumu bitti (3/3 bolum tamam)
+[  349.618] Menuden kapatildi
+[    7.744] DRM karti: /dev/dri/card0 (vc4)
+[    7.801] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.560] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.561] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.561] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.575] Ses aygiti: plughw:2,0
+[    8.601] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.656] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.691] Kare zamani: surucunun vblank damgasi
+[  285.093] Oyuncu 14 basladi
+[  285.093] Oyuncu 14 cputest basliyor
+[  319.066]   2. dalga (45 C)
+[  349.072]   3. dalga (47 C)
+[  379.171] Oyuncu 14 cputest kaydedildi (tamamlandi)
+[  386.633] Oyuncu 14 ramtest basliyor
+[  421.169]   2. dalga (46 C)
+[  451.175]   3. dalga (48 C)
+[  481.281] Oyuncu 14 ramtest kaydedildi (tamamlandi)
+[  483.455] Oyuncu 14 graphictest basliyor
+[  517.440]   2. dalga (47 C)
+[  547.445]   3. dalga (48 C)
+[  577.568] Oyuncu 14 graphictest kaydedildi (tamamlandi)
+[  580.118] Oyuncu 14 oturumu bitti (3/3 bolum tamam)
+[  587.103] Menuden kapatildi
+[    7.643] DRM karti: /dev/dri/card0 (vc4)
+[    7.700] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.471] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.471] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.471] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.485] Ses aygiti: plughw:2,0
+[    8.515] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.568] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.594] Kare zamani: surucunun vblank damgasi
+[   14.172] Oyuncu 15 basladi
+[   14.172] Oyuncu 15 cputest basliyor
+[   48.147]   2. dalga (30 C)
+[   78.152]   3. dalga (34 C)
+[  108.256] Oyuncu 15 cputest kaydedildi (tamamlandi)
+[  109.546] Oyuncu 15 ramtest basliyor
+[  144.082]   2. dalga (37 C)
+[  174.088]   3. dalga (39 C)
+[  204.189] Oyuncu 15 ramtest kaydedildi (tamamlandi)
+[  205.314] Oyuncu 15 graphictest basliyor
+[  239.299]   2. dalga (41 C)
+[  269.305]   3. dalga (42 C)
+[  299.407] Oyuncu 15 graphictest kaydedildi (tamamlandi)
+[  302.930] Oyuncu 15 oturumu bitti (3/3 bolum tamam)
+[  306.137] Menuden kapatildi
+[    7.691] DRM karti: /dev/dri/card0 (vc4)
+[    7.748] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.497] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.497] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.497] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.510] Ses aygiti: plughw:2,0
+[    8.544] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.600] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.640] Kare zamani: surucunun vblank damgasi
+[  198.317] Oyuncu 16 basladi
+[  198.317] Oyuncu 16 cputest basliyor
+[  232.289]   2. dalga (44 C)
+[  262.295]   3. dalga (46 C)
+[  292.403] Oyuncu 16 cputest kaydedildi (tamamlandi)
+[  296.848] Oyuncu 16 ramtest basliyor
+[  331.384]   2. dalga (46 C)
+[  361.390]   3. dalga (46 C)
+[  391.508] Oyuncu 16 ramtest kaydedildi (tamamlandi)
+[  393.970] Oyuncu 16 graphictest basliyor
+[  427.955]   2. dalga (47 C)
+[  457.961]   3. dalga (46 C)
+[  488.064] Oyuncu 16 graphictest kaydedildi (tamamlandi)
+[  492.172] Oyuncu 16 oturumu bitti (3/3 bolum tamam)
+[  501.815] Menuden kapatildi
+[    7.747] DRM karti: /dev/dri/card0 (vc4)
+[    7.804] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.560] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.560] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.560] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.575] Ses aygiti: plughw:2,0
+[    8.601] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.656] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.688] Kare zamani: surucunun vblank damgasi
+[   56.092] Oyuncu 17 basladi
+[   56.092] Oyuncu 17 cputest basliyor
+[   90.064]   2. dalga (33 C)
+[  120.070]   3. dalga (37 C)
+[  150.174] Oyuncu 17 cputest kaydedildi (tamamlandi)
+[  151.748] Oyuncu 17 ramtest basliyor
+[  186.284]   2. dalga (38 C)
+[  216.290]   3. dalga (40 C)
+[  246.396] Oyuncu 17 ramtest kaydedildi (tamamlandi)
+[  248.352] Oyuncu 17 graphictest basliyor
+[  282.337]   2. dalga (41 C)
+[  312.343]   3. dalga (43 C)
+[  342.449] Oyuncu 17 graphictest kaydedildi (tamamlandi)
+[  346.503] Oyuncu 17 oturumu bitti (3/3 bolum tamam)
+[  404.239] Menuden kapatildi
+[    7.727] DRM karti: /dev/dri/card0 (vc4)
+[    7.784] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.546] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.546] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.546] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.558] Ses aygiti: plughw:2,0
+[    8.593] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.648] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.677] Kare zamani: surucunun vblank damgasi
+[  228.697] Oyuncu 18 basladi
+[  228.697] Oyuncu 18 cputest basliyor
+[  262.667]   2. dalga (44 C)
+[  292.673]   3. dalga (47 C)
+[  322.785] Oyuncu 18 cputest kaydedildi (tamamlandi)
+[  331.890] Oyuncu 18 ramtest basliyor
+[  366.443]   2. dalga (47 C)
+[  396.449]   3. dalga (46 C)
+[  426.571] Oyuncu 18 ramtest kaydedildi (tamamlandi)
+[  431.386] Oyuncu 18 graphictest basliyor
+[  465.371]   2. dalga (47 C)
+[  495.377]   3. dalga (48 C)
+[  525.479] Oyuncu 18 graphictest kaydedildi (tamamlandi)
+[  538.597] Oyuncu 18 oturumu bitti (3/3 bolum tamam)
+[  545.667] Menuden kapatildi
+[    7.715] DRM karti: /dev/dri/card0 (vc4)
+[    7.772] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.534] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.534] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.534] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.549] Ses aygiti: plughw:2,0
+[    8.578] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.632] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.668] Kare zamani: surucunun vblank damgasi
+[   34.324] Oyuncu 19 basladi
+[   34.324] Oyuncu 19 cputest basliyor
+[   68.297]   2. dalga (28 C)
+[   98.303]   3. dalga (33 C)
+[  128.412] Oyuncu 19 cputest kaydedildi (tamamlandi)
+[  130.381] Oyuncu 19 ramtest basliyor
+[  164.918]   2. dalga (35 C)
+[  194.924]   3. dalga (37 C)
+[  225.045] Oyuncu 19 ramtest kaydedildi (tamamlandi)
+[  226.417] Oyuncu 19 graphictest basliyor
+[  260.402]   2. dalga (38 C)
+[  290.408]   3. dalga (39 C)
+[  320.510] Oyuncu 19 graphictest kaydedildi (tamamlandi)
+[  326.257] Oyuncu 19 oturumu bitti (3/3 bolum tamam)
+[  328.060] Menuden kapatildi
+[    7.695] DRM karti: /dev/dri/card0 (vc4)
+[    7.752] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.511] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.511] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.511] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.523] Ses aygiti: plughw:2,0
+[    8.553] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.608] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.634] Kare zamani: surucunun vblank damgasi
+[  145.319] Oyuncu 20 basladi
+[  145.320] Oyuncu 20 cputest basliyor
+[  179.293]   2. dalga (40 C)
+[  209.299]   3. dalga (41 C)
+[  239.404] Oyuncu 20 cputest kaydedildi (tamamlandi)
+[  241.845] Oyuncu 20 ramtest basliyor
+[  276.382]   2. dalga (42 C)
+[  306.388]   3. dalga (44 C)
+[  336.512] Oyuncu 20 ramtest kaydedildi (tamamlandi)
+[  340.255] Oyuncu 20 graphictest basliyor
+[  374.240]   2. dalga (43 C)
+[  404.245]   3. dalga (43 C)
+[  434.367] Oyuncu 20 graphictest kaydedildi (tamamlandi)
+[  443.254] Oyuncu 20 oturumu bitti (3/3 bolum tamam)
+[  450.055] Menuden kapatildi
+[    7.759] DRM karti: /dev/dri/card0 (vc4)
+[    7.816] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.572] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.572] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.572] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.587] Ses aygiti: plughw:2,0
+[    8.613] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.668] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.701] Kare zamani: surucunun vblank damgasi
+[   18.056] Oyuncu 21 basladi
+[   18.056] Oyuncu 21 cputest basliyor
+[   52.030]   2. dalga (29 C)
+[   82.036]   3. dalga (33 C)
+[  112.141] Oyuncu 21 cputest kaydedildi (tamamlandi)
+[  115.318] Oyuncu 21 ramtest basliyor
+[  149.855]   2. dalga (37 C)
+[  179.861]   3. dalga (37 C)
+[  209.963] Oyuncu 21 ramtest kaydedildi (tamamlandi)
+[  212.574] Oyuncu 21 graphictest basliyor
+[  246.559]   2. dalga (38 C)
+[  276.565]   3. dalga (41 C)
+[  306.670] Oyuncu 21 graphictest kaydedildi (tamamlandi)
+[  310.090] Oyuncu 21 oturumu bitti (3/3 bolum tamam)
+[  312.746] Menuden kapatildi
+[    7.687] DRM karti: /dev/dri/card0 (vc4)
+[    7.744] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.502] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.502] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.502] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.514] Ses aygiti: plughw:2,0
+[    8.548] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.604] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.639] Kare zamani: surucunun vblank damgasi
+[  297.929] Oyuncu 22 basladi
+[  297.929] Oyuncu 22 cputest basliyor
+[  331.902]   2. dalga (43 C)
+[  361.908]   3. dalga (45 C)
+[  392.016] Oyuncu 22 cputest kaydedildi (tamamlandi)
+[  394.053] Oyuncu 22 ramtest basliyor
+[  428.590]   2. dalga (45 C)
+[  458.596]   3. dalga (46 C)
+[  488.698] Oyuncu 22 ramtest kaydedildi (tamamlandi)
+[  489.036] Oyuncu 22 graphictest basliyor
+[  523.021]   2. dalga (45 C)
+[  553.027]   3. dalga (46 C)
+[  583.130] Oyuncu 22 graphictest kaydedildi (tamamlandi)
+[  592.118] Oyuncu 22 oturumu bitti (3/3 bolum tamam)
+[  594.590] Menuden kapatildi
+[    7.651] DRM karti: /dev/dri/card0 (vc4)
+[    7.707] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.473] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.473] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.473] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.487] Ses aygiti: plughw:2,0
+[    8.513] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.568] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.596] Kare zamani: surucunun vblank damgasi
+[   13.337] Oyuncu 23 basladi
+[   13.337] Oyuncu 23 cputest basliyor
+[   47.312]   2. dalga (28 C)
+[   77.318]   3. dalga (33 C)
+[  107.421] Oyuncu 23 cputest kaydedildi (tamamlandi)
+[  110.031] Oyuncu 23 ramtest basliyor
+[  144.568]   2. dalga (36 C)
+[  174.574]   3. dalga (37 C)
+[  204.679] Oyuncu 23 ramtest kaydedildi (tamamlandi)
+[  206.820] Oyuncu 23 graphictest basliyor
+[  240.805]   2. dalga (38 C)
+[  270.810]   3. dalga (39 C)
+[  300.917] Oyuncu 23 graphictest kaydedildi (tamamlandi)
+[  301.192] Oyuncu 23 oturumu bitti (3/3 bolum tamam)
+[  305.838] Menuden kapatildi
+[    7.739] DRM karti: /dev/dri/card0 (vc4)
+[    7.796] Ekran: vc4, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.559] Ses karti 0: vc4-hdmi-0 vc4-hdmi-0
+[    8.559] Ses karti 1: vc4-hdmi-1 vc4-hdmi-1
+[    8.559] Ses karti 2: bcm2835 Headphones bcm2835 Headphones
+[    8.573] Ses aygiti: plughw:2,0
+[    8.603] Cihaz: Raspberry Pi 4 Model B Rev 1.5, aarch64, 4 cekirdek, SIMD NEON | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.656] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.686] Kare zamani: surucunun vblank damgasi
+[  195.442] Oyuncu 24 basladi
+[  195.442] Oyuncu 24 cputest basliyor
+[  229.411]   2. dalga (40 C)
+[  259.417]   3. dalga (41 C)
+[  289.523] Oyuncu 24 cputest kaydedildi (tamamlandi)
+[  294.337] Oyuncu 24 ramtest basliyor
+[  328.874]   2. dalga (41 C)
+[  358.880]   3. dalga (43 C)
+[  389.021] Oyuncu 24 ramtest kaydedildi (tamamlandi)
+[  394.051] Oyuncu 24 graphictest basliyor
+[  428.036]   2. dalga (42 C)
+[  458.042]   3. dalga (43 C)
+[  488.147] Oyuncu 24 graphictest kaydedildi (tamamlandi)
+[  488.424] Oyuncu 24 oturumu bitti (3/3 bolum tamam)
+[  492.818] Menuden kapatildi

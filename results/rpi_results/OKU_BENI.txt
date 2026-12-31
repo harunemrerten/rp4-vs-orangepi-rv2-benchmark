@@ -1,0 +1,22 @@
+BU KLASÖRDE NE VAR?
+===================
+tum_sonuclar.csv              Bütün oyuncular + testler tek tabloda (karşılaştırma için bunu kullan).
+                              Her test 4 satır: genel, hafif, orta, agir.
+oyuncuN/oyuncuN_ozet.txt      Oyuncunun üç testi yan yana.
+oyuncuN/oyuncuN_cputest.txt   Tek testin okunabilir raporu (ramtest ve graphictest de aynı).
+   ..._yarim1...              Yarıda bırakılıp sonra yeniden oynanan testin eski kaydı.
+   ..._saniyelik.csv          Saniye saniye: FPS, kare süresi, CPU, RAM, sıcaklık.
+   ..._kareler.csv            Ham veri: her kare bir satır.
+
+TERİMLER
+--------
+FPS                   Saniyede ekrana çıkan kare. Kare süresi = 1000 / FPS (ms).
+En kötü %1 FPS        En yavaş %1'lik karelerin ortalaması. Hissedilen takılmayı ortalama FPS'ten iyi gösterir.
+Varyans / std / jitter Kare zamanlamasının tutarlılığı. Küçük = daha akıcı.
+Zamanında kare        Hedef sürenin (60 Hz'de 16.67 ms) en çok 1.5 katında gelen karelerin yüzdesi.
+Takılma               Hedef sürenin 2.5 katından uzun süren kare.
+İş süresi             Karenin hesap + çizim süresi, ekran beklemesi hariç. İki kart da 60 FPS'e ulaşsa bile
+                      hangisinin daha rahat olduğunu gösterir.
+Girdi gecikmesi       Kolun olayının çekirdeğe ulaşmasından, sonucu içeren karenin ekrana çıkmasına kadar geçen süre.
+                      Kolun kendi USB gecikmesi ve panelin piksel tepkisi dahil değildir (iki kartta da aynı donanım).
+Yük kimliği           İş yükü ayarlarının özeti. İki kartta farklıysa sonuçlar karşılaştırılamaz.

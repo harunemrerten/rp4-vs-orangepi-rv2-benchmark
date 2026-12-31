@@ -1,0 +1,1 @@
+ce8fdff4097e5678fc826234ee686995b7109f221a7846763b70117eedb2ba11  raspberrypi_4_oyun.img

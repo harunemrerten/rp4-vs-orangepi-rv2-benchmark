@@ -1,0 +1,10 @@
+# Raspberry Pi 4 config.txt sonuna eklenecek satirlar (tools/imaja_kur.sh bunu kendisi yapar)
+[all]
+# Kulaklik cikisi. vc4-kms-v3d satirindan ONCE olmali: o surucunun de "audio" adli ayari var,
+# sonra yazilirsa satiri o kapar ve kulaklik kapali kalir. Bos dtoverlay= onceki surucunun kapsamini bitirir.
+dtoverlay=
+dtparam=audio=on
+# DRM/KMS ekran surucusu; bu olmadan /dev/dri/card0 olusmaz ve oyun goruntu veremez
+dtoverlay=vc4-kms-v3d
+# RV2 ile esit kosul: tavan 1600 MHz (Pi 4 normalde 1500). Sabitleyen: S99testbench
+arm_freq=1600

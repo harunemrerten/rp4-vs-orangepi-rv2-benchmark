@@ -1,0 +1,31 @@
+# --- Kart imajlari: GitHub tek dosyada 100 MB'i kabul etmez.
+# Imajlarin kendisi yerine SHA256SUMS_*.txt dosyalari yuklenir.
+*.img
+*.img.*
+*.ext4
+*.vfat
+
+# --- Oyunun uretilen dosyalari (kaynak koddan yeniden olusur)
+build/
+build-*/
+/improved_benchmark_game/cikti/
+/improved_benchmark_game/kayitlar/
+__pycache__/
+*.pyc
+
+# --- Kisisel belgeler ve kullanilmayan gorseller
+*.docx
+*.pdf
+assets_tat_is_not_yet_used/
+
+# --- Makale taslagi (sekiller, tablolar) ve paylasilacak imaj kopyalari
+/paper/
+/shared_images/
+
+# --- Programlarin gecici dosyalari
+.claude/
+.~lock.*#
+*~
+*.swp
+*.zip
+.DS_Store

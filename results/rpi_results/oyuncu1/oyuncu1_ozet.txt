@@ -1,0 +1,17 @@
+OYUNCU 1 ÖZETİ  -  Raspberry Pi 4 Model B Rev 1.5 (aarch64)
+Tarih: saat ayarlı değil (kartta RTC yok)
+
+                                        CPU TESTİ      RAM TESTİ   GRAFİK TESTİ
+-------------------------------------------------------------------------------
+Ortalama FPS                                 59.8           55.4           56.9
+En kötü %1 kare FPS                          59.7           29.9           29.9
+Kare süresi (ms)                            16.72          18.07          17.57
+Kare süresi varyansı (ms²)                   0.00          20.71          13.62
+Zamanında gelen kare (%)                    100.0           91.9           94.9
+Kare başına iş süresi (ms)                   9.30          13.35          13.72
+Girdi gecikmesi (ms)                         40.9           40.6           39.3
+CPU kullanımı (%)                            33.0           19.3           20.1
+RAM kullanımı (MB)                            145            375            150
+En yüksek sıcaklık (°C)                      41.4           42.8           45.8
+Skor                                        27690          25050          31880
+Durum                                  tamamlandı     tamamlandı     tamamlandı

@@ -1,0 +1,571 @@
+[    7.110] DRM karti: /dev/dri/card1 (rvdisplay)
+[    7.139] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.461] Ses karti 0: snd-hdmi snd-hdmi
+[    8.461] Ses karti 1: snd-es8323 snd-es8323
+[    8.477] Ses aygiti: plughw:1,0
+[    8.527] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.656] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.718] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[    6.919] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.947] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.237] Ses karti 0: snd-hdmi snd-hdmi
+[    8.237] Ses karti 1: snd-es8323 snd-es8323
+[    8.254] Ses aygiti: plughw:1,0
+[    8.304] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.448] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.509] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  218.508] Oyuncu 1 basladi
+[  218.508] Oyuncu 1 cputest basliyor
+[  252.485]   2. dalga (39 C)
+[  282.491]   3. dalga (45 C)
+[  312.586] Oyuncu 1 cputest kaydedildi (tamamlandi)
+[  322.577] Oyuncu 1 ramtest basliyor
+[  358.534]   2. dalga (43 C)
+[  388.526]   3. dalga (44 C)
+[  418.655] Oyuncu 1 ramtest kaydedildi (tamamlandi)
+[  427.756] Oyuncu 1 graphictest basliyor
+[  461.748]   2. dalga (44 C)
+[  491.757]   3. dalga (44 C)
+[  521.865] Oyuncu 1 graphictest kaydedildi (tamamlandi)
+[  527.826] Oyuncu 1 oturumu bitti (3/3 bolum tamam)
+[  567.622] Menuden kapatildi
+[    7.922] DRM karti: /dev/dri/card1 (rvdisplay)
+[    7.951] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    9.239] Ses karti 0: snd-hdmi snd-hdmi
+[    9.239] Ses karti 1: snd-es8323 snd-es8323
+[    9.256] Ses aygiti: plughw:1,0
+[    9.307] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    9.428] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    9.485] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   17.953] Oyuncu 2 basladi
+[   17.953] Oyuncu 2 cputest basliyor
+[   51.927]   2. dalga (33 C)
+[   81.933]   3. dalga (40 C)
+[  112.022] Oyuncu 2 cputest kaydedildi (tamamlandi)
+[  113.761] Oyuncu 2 ramtest basliyor
+[  149.668]   2. dalga (39 C)
+[  179.674]   3. dalga (41 C)
+[  209.782] Oyuncu 2 ramtest kaydedildi (tamamlandi)
+[  210.666] Oyuncu 2 graphictest basliyor
+[  244.657]   2. dalga (43 C)
+[  274.648]   3. dalga (43 C)
+[  304.740] Oyuncu 2 graphictest kaydedildi (tamamlandi)
+[  305.014] Oyuncu 2 oturumu bitti (3/3 bolum tamam)
+[  312.707] Menuden kapatildi
+[    6.821] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.851] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.139] Ses karti 0: snd-hdmi snd-hdmi
+[    8.139] Ses karti 1: snd-es8323 snd-es8323
+[    8.155] Ses aygiti: plughw:1,0
+[    8.207] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.328] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.385] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   66.405] Oyuncu 3 basladi
+[   66.406] Oyuncu 3 cputest basliyor
+[  100.391]   2. dalga (39 C)
+[  130.380]   3. dalga (45 C)
+[  160.508] Oyuncu 3 cputest kaydedildi (tamamlandi)
+[  162.877] Oyuncu 3 ramtest basliyor
+[  198.784]   2. dalga (43 C)
+[  228.790]   3. dalga (44 C)
+[  258.887] Oyuncu 3 ramtest kaydedildi (tamamlandi)
+[  259.832] Oyuncu 3 graphictest basliyor
+[  293.816]   2. dalga (46 C)
+[  323.808]   3. dalga (46 C)
+[  353.910] Oyuncu 3 graphictest kaydedildi (tamamlandi)
+[  354.227] Oyuncu 3 oturumu bitti (3/3 bolum tamam)
+[  362.574] Menuden kapatildi
+[    6.853] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.883] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.177] Ses karti 0: snd-hdmi snd-hdmi
+[    8.177] Ses karti 1: snd-es8323 snd-es8323
+[    8.193] Ses aygiti: plughw:1,0
+[    8.244] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.380] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.445] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   13.352] Oyuncu 4 basladi
+[   13.352] Oyuncu 4 cputest basliyor
+[   47.327]   2. dalga (31 C)
+[   77.327]   3. dalga (39 C)
+[  107.427] Oyuncu 4 cputest kaydedildi (tamamlandi)
+[  111.016] Oyuncu 4 ramtest basliyor
+[  146.957]   2. dalga (39 C)
+[  176.968]   3. dalga (41 C)
+[  207.062] Oyuncu 4 ramtest kaydedildi (tamamlandi)
+[  209.877] Oyuncu 4 graphictest basliyor
+[  243.888]   2. dalga (42 C)
+[  273.883]   3. dalga (43 C)
+[  304.004] Oyuncu 4 graphictest kaydedildi (tamamlandi)
+[  308.545] Oyuncu 4 oturumu bitti (3/3 bolum tamam)
+[  311.555] Menuden kapatildi
+[    6.784] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.815] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.103] Ses karti 0: snd-hdmi snd-hdmi
+[    8.103] Ses karti 1: snd-es8323 snd-es8323
+[    8.119] Ses aygiti: plughw:1,0
+[    8.170] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.292] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.347] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   31.787] Menuden kapatildi
+[    6.893] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.923] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.244] Ses karti 0: snd-hdmi snd-hdmi
+[    8.244] Ses karti 1: snd-es8323 snd-es8323
+[    8.262] Ses aygiti: plughw:1,0
+[    8.310] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.444] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.502] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  265.628] Oyuncu 5 basladi
+[  265.628] Oyuncu 5 cputest basliyor
+[  299.601]   2. dalga (44 C)
+[  329.608]   3. dalga (48 C)
+[  359.701] Oyuncu 5 cputest kaydedildi (tamamlandi)
+[  367.320] Oyuncu 5 ramtest basliyor
+[  403.243]   2. dalga (45 C)
+[  433.249]   3. dalga (47 C)
+[  463.327] Oyuncu 5 ramtest kaydedildi (tamamlandi)
+[  466.231] Oyuncu 5 graphictest basliyor
+[  500.205]   2. dalga (47 C)
+[  530.203]   3. dalga (46 C)
+[  560.309] Oyuncu 5 graphictest kaydedildi (tamamlandi)
+[  566.040] Oyuncu 5 oturumu bitti (3/3 bolum tamam)
+[  570.653] Menuden kapatildi
+[    6.834] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.863] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.152] Ses karti 0: snd-hdmi snd-hdmi
+[    8.152] Ses karti 1: snd-es8323 snd-es8323
+[    8.170] Ses aygiti: plughw:1,0
+[    8.218] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.340] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.405] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   18.548] Oyuncu 6 basladi
+[   18.548] Oyuncu 6 cputest basliyor
+[   52.536]   2. dalga (30 C)
+[   82.525]   3. dalga (38 C)
+[  112.638] Oyuncu 6 cputest kaydedildi (tamamlandi)
+[  114.336] Oyuncu 6 ramtest basliyor
+[  150.243]   2. dalga (38 C)
+[  180.249]   3. dalga (40 C)
+[  210.350] Oyuncu 6 ramtest kaydedildi (tamamlandi)
+[  211.910] Oyuncu 6 graphictest basliyor
+[  245.926]   2. dalga (41 C)
+[  275.928]   3. dalga (41 C)
+[  306.019] Oyuncu 6 graphictest kaydedildi (tamamlandi)
+[  312.803] Oyuncu 6 oturumu bitti (3/3 bolum tamam)
+[  314.395] Menuden kapatildi
+[    7.040] DRM karti: /dev/dri/card1 (rvdisplay)
+[    7.071] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.390] Ses karti 0: snd-hdmi snd-hdmi
+[    8.390] Ses karti 1: snd-es8323 snd-es8323
+[    8.407] Ses aygiti: plughw:1,0
+[    8.462] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.592] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.648] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  173.417] Oyuncu 7 basladi
+[  173.417] Oyuncu 7 cputest basliyor
+[  207.388]   2. dalga (43 C)
+[  237.381]   3. dalga (47 C)
+[  267.489] Oyuncu 7 cputest kaydedildi (tamamlandi)
+[  270.593] Oyuncu 7 ramtest basliyor
+[  306.500]   2. dalga (45 C)
+[  336.506]   3. dalga (47 C)
+[  366.606] Oyuncu 7 ramtest kaydedildi (tamamlandi)
+[  374.719] Oyuncu 7 graphictest basliyor
+[  408.713]   2. dalga (47 C)
+[  438.711]   3. dalga (47 C)
+[  468.813] Oyuncu 7 graphictest kaydedildi (tamamlandi)
+[  475.837] Oyuncu 7 oturumu bitti (3/3 bolum tamam)
+[  479.160] Menuden kapatildi
+[    6.807] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.835] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.127] Ses karti 0: snd-hdmi snd-hdmi
+[    8.127] Ses karti 1: snd-es8323 snd-es8323
+[    8.143] Ses aygiti: plughw:1,0
+[    8.194] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.316] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.376] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   21.280] Oyuncu 8 basladi
+[   21.280] Oyuncu 8 cputest basliyor
+[   55.248]   2. dalga (31 C)
+[   85.254]   3. dalga (39 C)
+[  115.347] Oyuncu 8 cputest kaydedildi (tamamlandi)
+[  118.503] Oyuncu 8 ramtest basliyor
+[  154.410]   2. dalga (38 C)
+[  184.416]   3. dalga (40 C)
+[  214.519] Oyuncu 8 ramtest kaydedildi (tamamlandi)
+[  216.227] Oyuncu 8 graphictest basliyor
+[  250.231]   2. dalga (41 C)
+[  280.219]   3. dalga (42 C)
+[  310.320] Oyuncu 8 graphictest kaydedildi (tamamlandi)
+[  313.012] Oyuncu 8 oturumu bitti (3/3 bolum tamam)
+[  314.596] Menuden kapatildi
+[    6.843] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.871] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.156] Ses karti 0: snd-hdmi snd-hdmi
+[    8.156] Ses karti 1: snd-es8323 snd-es8323
+[    8.173] Ses aygiti: plughw:1,0
+[    8.222] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.356] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.412] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  110.549] Oyuncu 9 basladi
+[  110.549] Oyuncu 9 cputest basliyor
+[  144.517]   2. dalga (39 C)
+[  174.523]   3. dalga (44 C)
+[  204.618] Oyuncu 9 cputest kaydedildi (tamamlandi)
+[  204.930] Oyuncu 9 ramtest basliyor
+[  240.854]   2. dalga (42 C)
+[  270.844]   3. dalga (43 C)
+[  300.941] Oyuncu 9 ramtest kaydedildi (tamamlandi)
+[  303.641] Oyuncu 9 graphictest basliyor
+[  337.633]   2. dalga (45 C)
+[  367.653]   3. dalga (44 C)
+[  397.737] Oyuncu 9 graphictest kaydedildi (tamamlandi)
+[  401.474] Oyuncu 9 oturumu bitti (3/3 bolum tamam)
+[  403.423] Menuden kapatildi
+[    6.799] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.827] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.113] Ses karti 0: snd-hdmi snd-hdmi
+[    8.113] Ses karti 1: snd-es8323 snd-es8323
+[    8.129] Ses aygiti: plughw:1,0
+[    8.180] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.316] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.371] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   21.655] Oyuncu 10 basladi
+[   21.655] Oyuncu 10 cputest basliyor
+[   55.628]   2. dalga (31 C)
+[   85.634]   3. dalga (39 C)
+[  115.752] Oyuncu 10 cputest kaydedildi (tamamlandi)
+[  121.090] Oyuncu 10 ramtest basliyor
+[  156.997]   2. dalga (39 C)
+[  187.003]   3. dalga (40 C)
+[  217.104] Oyuncu 10 ramtest kaydedildi (tamamlandi)
+[  240.495] Oyuncu 10 graphictest basliyor
+[  274.500]   2. dalga (43 C)
+[  304.512]   3. dalga (43 C)
+[  334.593] Oyuncu 10 graphictest kaydedildi (tamamlandi)
+[  340.337] Oyuncu 10 oturumu bitti (3/3 bolum tamam)
+[  343.010] Menuden kapatildi
+[    6.832] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.863] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.178] Ses karti 0: snd-hdmi snd-hdmi
+[    8.178] Ses karti 1: snd-es8323 snd-es8323
+[    8.194] Ses aygiti: plughw:1,0
+[    8.250] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.380] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.438] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  139.275] Oyuncu 11 basladi
+[  139.275] Oyuncu 11 cputest basliyor
+[  173.245]   2. dalga (43 C)
+[  203.251]   3. dalga (48 C)
+[  233.363] Oyuncu 11 cputest kaydedildi (tamamlandi)
+[  241.214] Oyuncu 11 ramtest basliyor
+[  277.104]   2. dalga (45 C)
+[  307.110]   3. dalga (47 C)
+[  337.215] Oyuncu 11 ramtest kaydedildi (tamamlandi)
+[  340.142] Oyuncu 11 graphictest basliyor
+[  374.123]   2. dalga (47 C)
+[  404.130]   3. dalga (46 C)
+[  434.257] Oyuncu 11 graphictest kaydedildi (tamamlandi)
+[  439.722] Oyuncu 11 oturumu bitti (3/3 bolum tamam)
+[  440.888] Menuden kapatildi
+[    6.825] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.855] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.173] Ses karti 0: snd-hdmi snd-hdmi
+[    8.173] Ses karti 1: snd-es8323 snd-es8323
+[    8.190] Ses aygiti: plughw:1,0
+[    8.240] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.364] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.425] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   19.200] Oyuncu 12 basladi
+[   19.200] Oyuncu 12 cputest basliyor
+[   53.174]   2. dalga (30 C)
+[   83.164]   3. dalga (38 C)
+[  113.311] Oyuncu 12 cputest kaydedildi (tamamlandi)
+[  120.357] Oyuncu 12 ramtest basliyor
+[  156.281]   2. dalga (38 C)
+[  186.291]   3. dalga (40 C)
+[  216.389] Oyuncu 12 ramtest kaydedildi (tamamlandi)
+[  219.904] Oyuncu 12 graphictest basliyor
+[  253.881]   2. dalga (42 C)
+[  283.886]   3. dalga (44 C)
+[  314.018] Oyuncu 12 graphictest kaydedildi (tamamlandi)
+[  318.210] Oyuncu 12 oturumu bitti (3/3 bolum tamam)
+[  320.701] Menuden kapatildi
+[    6.829] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.859] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.180] Ses karti 0: snd-hdmi snd-hdmi
+[    8.180] Ses karti 1: snd-es8323 snd-es8323
+[    8.197] Ses aygiti: plughw:1,0
+[    8.246] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.376] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.434] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  162.085] Oyuncu 13 basladi
+[  162.085] Oyuncu 13 cputest basliyor
+[  196.076]   2. dalga (44 C)
+[  226.065]   3. dalga (49 C)
+[  256.183] Oyuncu 13 cputest kaydedildi (tamamlandi)
+[  287.481] Oyuncu 13 ramtest basliyor
+[  323.388]   2. dalga (45 C)
+[  353.394]   3. dalga (46 C)
+[  383.496] Oyuncu 13 ramtest kaydedildi (tamamlandi)
+[  386.158] Oyuncu 13 graphictest basliyor
+[  420.142]   2. dalga (46 C)
+[  450.150]   3. dalga (46 C)
+[  480.257] Oyuncu 13 graphictest kaydedildi (tamamlandi)
+[  486.951] Oyuncu 13 oturumu bitti (3/3 bolum tamam)
+[  495.081] Menuden kapatildi
+[    6.796] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.827] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.119] Ses karti 0: snd-hdmi snd-hdmi
+[    8.119] Ses karti 1: snd-es8323 snd-es8323
+[    8.136] Ses aygiti: plughw:1,0
+[    8.186] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.308] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.364] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   18.241] Oyuncu 14 basladi
+[   18.241] Oyuncu 14 cputest basliyor
+[   52.210]   2. dalga (31 C)
+[   82.219]   3. dalga (39 C)
+[  112.332] Oyuncu 14 cputest kaydedildi (tamamlandi)
+[  114.027] Oyuncu 14 ramtest basliyor
+[  149.968]   2. dalga (39 C)
+[  179.957]   3. dalga (41 C)
+[  210.062] Oyuncu 14 ramtest kaydedildi (tamamlandi)
+[  211.534] Oyuncu 14 graphictest basliyor
+[  245.522]   2. dalga (43 C)
+[  275.534]   3. dalga (43 C)
+[  305.636] Oyuncu 14 graphictest kaydedildi (tamamlandi)
+[  312.296] Oyuncu 14 oturumu bitti (3/3 bolum tamam)
+[  316.376] Menuden kapatildi
+[    6.893] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.923] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.224] Ses karti 0: snd-hdmi snd-hdmi
+[    8.224] Ses karti 1: snd-es8323 snd-es8323
+[    8.241] Ses aygiti: plughw:1,0
+[    8.291] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.420] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.486] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  212.425] Oyuncu 15 basladi
+[  212.425] Oyuncu 15 cputest basliyor
+[  246.393]   2. dalga (42 C)
+[  276.382]   3. dalga (48 C)
+[  306.497] Oyuncu 15 cputest kaydedildi (tamamlandi)
+[  315.649] Oyuncu 15 ramtest basliyor
+[  351.573]   2. dalga (45 C)
+[  381.574]   3. dalga (45 C)
+[  411.664] Oyuncu 15 ramtest kaydedildi (tamamlandi)
+[  415.814] Oyuncu 15 graphictest basliyor
+[  449.810]   2. dalga (46 C)
+[  479.805]   3. dalga (46 C)
+[  509.918] Oyuncu 15 graphictest kaydedildi (tamamlandi)
+[  510.058] Oyuncu 15 oturumu bitti (3/3 bolum tamam)
+[  528.113] Menuden kapatildi
+[    6.876] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.907] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.194] Ses karti 0: snd-hdmi snd-hdmi
+[    8.194] Ses karti 1: snd-es8323 snd-es8323
+[    8.210] Ses aygiti: plughw:1,0
+[    8.263] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.404] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.456] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  105.896] Oyuncu 16 basladi
+[  105.896] Oyuncu 16 cputest basliyor
+[  139.881]   2. dalga (38 C)
+[  169.870]   3. dalga (44 C)
+[  199.990] Oyuncu 16 cputest kaydedildi (tamamlandi)
+[  202.751] Oyuncu 16 ramtest basliyor
+[  238.708]   2. dalga (42 C)
+[  268.718]   3. dalga (42 C)
+[  298.840] Oyuncu 16 ramtest kaydedildi (tamamlandi)
+[  301.111] Oyuncu 16 graphictest basliyor
+[  335.105]   2. dalga (44 C)
+[  365.089]   3. dalga (44 C)
+[  395.213] Oyuncu 16 graphictest kaydedildi (tamamlandi)
+[  404.719] Oyuncu 16 oturumu bitti (3/3 bolum tamam)
+[  409.499] Menuden kapatildi
+[    6.791] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.819] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.107] Ses karti 0: snd-hdmi snd-hdmi
+[    8.107] Ses karti 1: snd-es8323 snd-es8323
+[    8.123] Ses aygiti: plughw:1,0
+[    8.175] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.296] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.351] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  444.245] Oyuncu 17 basladi
+[  444.246] Oyuncu 17 cputest basliyor
+[  478.199]   2. dalga (46 C)
+[  508.205]   3. dalga (52 C)
+[  538.319] Oyuncu 17 cputest kaydedildi (tamamlandi)
+[  542.356] Oyuncu 17 ramtest basliyor
+[  578.313]   2. dalga (47 C)
+[  608.319]   3. dalga (48 C)
+[  638.422] Oyuncu 17 ramtest kaydedildi (tamamlandi)
+[  639.880] Oyuncu 17 graphictest basliyor
+[  673.867]   2. dalga (48 C)
+[  703.880]   3. dalga (48 C)
+[  733.966] Oyuncu 17 graphictest kaydedildi (tamamlandi)
+[  737.900] Oyuncu 17 oturumu bitti (3/3 bolum tamam)
+[  739.541] Menuden kapatildi
+[    6.782] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.811] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.108] Ses karti 0: snd-hdmi snd-hdmi
+[    8.108] Ses karti 1: snd-es8323 snd-es8323
+[    8.125] Ses aygiti: plughw:1,0
+[    8.175] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.304] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.372] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   16.999] Oyuncu 18 basladi
+[   16.999] Oyuncu 18 cputest basliyor
+[   50.965]   2. dalga (31 C)
+[   80.971]   3. dalga (38 C)
+[  111.071] Oyuncu 18 cputest kaydedildi (tamamlandi)
+[  114.939] Oyuncu 18 graphictest basliyor
+[  148.914]   2. dalga (39 C)
+[  178.937]   3. dalga (40 C)
+[  209.039] Oyuncu 18 graphictest kaydedildi (tamamlandi)
+[  219.583] Oyuncu 18 ramtest basliyor
+[  255.490]   2. dalga (41 C)
+[  285.500]   3. dalga (43 C)
+[  315.617] Oyuncu 18 ramtest kaydedildi (tamamlandi)
+[  320.716] Oyuncu 18 oturumu bitti (3/3 bolum tamam)
+[  322.641] Menuden kapatildi
+[    7.370] DRM karti: /dev/dri/card1 (rvdisplay)
+[    7.399] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.731] Ses karti 0: snd-hdmi snd-hdmi
+[    8.732] Ses karti 1: snd-es8323 snd-es8323
+[    8.748] Ses aygiti: plughw:1,0
+[    8.799] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.924] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.979] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   91.669] Oyuncu 19 basladi
+[   91.669] Oyuncu 19 cputest basliyor
+[  125.658]   2. dalga (35 C)
+[  155.648]   3. dalga (40 C)
+[  185.771] Oyuncu 19 cputest kaydedildi (tamamlandi)
+[  188.746] Oyuncu 19 ramtest basliyor
+[  224.653]   2. dalga (38 C)
+[  254.646]   3. dalga (39 C)
+[  284.773] Oyuncu 19 ramtest kaydedildi (tamamlandi)
+[  287.741] Oyuncu 19 graphictest basliyor
+[  321.747]   2. dalga (41 C)
+[  351.770]   3. dalga (41 C)
+[  381.889] Oyuncu 19 graphictest kaydedildi (tamamlandi)
+[  387.109] Oyuncu 19 oturumu bitti (3/3 bolum tamam)
+[  388.436] Menuden kapatildi
+[    6.871] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.899] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.223] Ses karti 0: snd-hdmi snd-hdmi
+[    8.224] Ses karti 1: snd-es8323 snd-es8323
+[    8.240] Ses aygiti: plughw:1,0
+[    8.290] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.416] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.469] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   27.268] Oyuncu 20 basladi
+[   27.268] Oyuncu 20 cputest basliyor
+[   61.242]   2. dalga (33 C)
+[   91.242]   3. dalga (38 C)
+[  121.354] Oyuncu 20 cputest kaydedildi (tamamlandi)
+[  128.843] Oyuncu 20 ramtest basliyor
+[  164.767]   2. dalga (39 C)
+[  194.779]   3. dalga (40 C)
+[  224.880] Oyuncu 20 ramtest kaydedildi (tamamlandi)
+[  230.696] Oyuncu 20 graphictest basliyor
+[  264.702]   2. dalga (41 C)
+[  294.711]   3. dalga (42 C)
+[  324.819] Oyuncu 20 graphictest kaydedildi (tamamlandi)
+[  334.524] Oyuncu 20 oturumu bitti (3/3 bolum tamam)
+[  339.769] Menuden kapatildi
+[    6.866] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.895] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.185] Ses karti 0: snd-hdmi snd-hdmi
+[    8.185] Ses karti 1: snd-es8323 snd-es8323
+[    8.202] Ses aygiti: plughw:1,0
+[    8.252] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.388] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.456] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  210.774] Oyuncu 21 basladi
+[  210.774] Oyuncu 21 graphictest basliyor
+[  244.741]   2. dalga (43 C)
+[  274.753]   3. dalga (44 C)
+[  304.875] Oyuncu 21 graphictest kaydedildi (tamamlandi)
+[  312.176] Oyuncu 21 cputest basliyor
+[  346.161]   2. dalga (42 C)
+[  376.167]   3. dalga (47 C)
+[  406.288] Oyuncu 21 cputest kaydedildi (tamamlandi)
+[  409.583] Oyuncu 21 ramtest basliyor
+[  445.540]   2. dalga (45 C)
+[  475.546]   3. dalga (45 C)
+[  505.674] Oyuncu 21 ramtest kaydedildi (tamamlandi)
+[  510.301] Oyuncu 21 oturumu bitti (3/3 bolum tamam)
+[  512.552] Menuden kapatildi
+[    6.826] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.855] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.179] Ses karti 0: snd-hdmi snd-hdmi
+[    8.179] Ses karti 1: snd-es8323 snd-es8323
+[    8.195] Ses aygiti: plughw:1,0
+[    8.247] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.372] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.437] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   14.081] Oyuncu 22 basladi
+[   14.081] Oyuncu 22 cputest basliyor
+[   48.072]   2. dalga (29 C)
+[   78.061]   3. dalga (37 C)
+[  108.184] Oyuncu 22 cputest kaydedildi (tamamlandi)
+[  113.533] Oyuncu 22 ramtest basliyor
+[  149.440]   2. dalga (37 C)
+[  179.446]   3. dalga (39 C)
+[  209.551] Oyuncu 22 ramtest kaydedildi (tamamlandi)
+[  212.762] Oyuncu 22 graphictest basliyor
+[  246.765]   2. dalga (41 C)
+[  276.760]   3. dalga (42 C)
+[  306.865] Oyuncu 22 graphictest kaydedildi (tamamlandi)
+[  310.489] Oyuncu 22 oturumu bitti (3/3 bolum tamam)
+[  314.867] Menuden kapatildi
+[    6.813] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.843] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.137] Ses karti 0: snd-hdmi snd-hdmi
+[    8.137] Ses karti 1: snd-es8323 snd-es8323
+[    8.154] Ses aygiti: plughw:1,0
+[    8.204] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.332] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.392] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[  162.901] Oyuncu 23 basladi
+[  162.901] Oyuncu 23 cputest basliyor
+[  196.869]   2. dalga (39 C)
+[  226.875]   3. dalga (45 C)
+[  256.988] Oyuncu 23 cputest kaydedildi (tamamlandi)
+[  260.358] Oyuncu 23 ramtest basliyor
+[  296.265]   2. dalga (42 C)
+[  326.271]   3. dalga (43 C)
+[  356.398] Oyuncu 23 ramtest kaydedildi (tamamlandi)
+[  358.116] Oyuncu 23 graphictest basliyor
+[  392.117]   2. dalga (44 C)
+[  422.118]   3. dalga (43 C)
+[  452.241] Oyuncu 23 graphictest kaydedildi (tamamlandi)
+[  454.640] Oyuncu 23 oturumu bitti (3/3 bolum tamam)
+[  457.301] Menuden kapatildi
+[    6.817] DRM karti: /dev/dri/card1 (rvdisplay)
+[    6.847] Ekran: rvdisplay, HDMI-A-1, 1024x600 @ 59.82 Hz
+[    8.137] Ses karti 0: snd-hdmi snd-hdmi
+[    8.137] Ses karti 1: snd-es8323 snd-es8323
+[    8.153] Ses aygiti: plughw:1,0
+[    8.204] Cihaz: ky x1 orangepi-rv2 board, riscv64, 4 cekirdek, SIMD yok (skaler) | sure=90s cpu_mhz=1600 cpu_is=16/64/160 cpu_thread=4 ram_dizi=3x64MB ram_tarama=8/20/40MB ram_rastgele=5000/15000/30000 parcacik=300/1000/2500 dusman=8/13/18
+[    8.332] Oyun kolu baglandi: Logitech Logitech Dual Action [046d:c216, D modu]
+[    8.396] Kare zamani: flip olayinin gelis ani (surucu damga vermiyor)
+[   17.087] Oyuncu 24 basladi
+[   17.087] Oyuncu 24 cputest basliyor
+[   51.057]   2. dalga (28 C)
+[   81.063]   3. dalga (35 C)
+[  111.170] Oyuncu 24 cputest kaydedildi (tamamlandi)
+[  111.336] Oyuncu 24 ramtest basliyor
+[  147.276]   2. dalga (34 C)
+[  177.269]   3. dalga (35 C)
+[  207.394] Oyuncu 24 ramtest kaydedildi (tamamlandi)
+[  224.093] Oyuncu 24 oturumu bitti (2/3 bolum tamam)
+[  228.377] Oyuncu 24 kaldigi yerden devam ediyor (2/3 bolum tamam)
+[  242.526] Oyuncu 24 graphictest basliyor
+[  276.530]   2. dalga (38 C)
+[  306.549]   3. dalga (38 C)
+[  336.650] Oyuncu 24 graphictest kaydedildi (tamamlandi)
+[  336.803] Oyuncu 24 oturumu bitti (3/3 bolum tamam)
+[ 1263.307] Menuden kapatildi

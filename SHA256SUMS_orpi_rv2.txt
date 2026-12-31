@@ -1,0 +1,1 @@
+bd0c80b85444deb8bca9cc17ad990b04639ad108d39d3b743aae34673b0ab057  orangepi_rv2_current_trimmed.img
